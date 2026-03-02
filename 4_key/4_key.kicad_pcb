@@ -120,26 +120,5 @@
 		)
 	)
 	(net 0 "")
-	(zone
-		(net 0)
-		(net_name "")
-		(layer "Edge.Cuts")
-		(uuid "f861335d-e538-4081-bbe8-494ed11d96a6")
-		(hatch edge 0.5)
-		(connect_pads
-			(clearance 0.5)
-		)
-		(min_thickness 0.25)
-		(filled_areas_thickness no)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-		)
-		(polygon
-			(pts
-				(xy 180 70) (xy 210 70) (xy 210 100) (xy 180 100) (xy 180 90) (xy 160 90) (xy 160 80) (xy 180 80)
-			)
-		)
-	)
 	(embedded_fonts no)
 )
